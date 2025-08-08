@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+    <title>To DO</title>
+</head>
+<body>
+    <section class="todo">
+        <h2>DAILY To-Do</h2>
+        <div class="input">
+            <input 
+            type="text" 
+            class="input-field"  
+            id="todoInput" 
+            placeholder="Add a task"
+            /> 
+            <button class="button">Add</button>
+        </div>
+        <ul class="scroll">
+            <li id="todoList"></li>
+        </ul>
+        <div>
+            <hr class="counter"/>
+            <div class="counter-container">
+            <p><span id = "todoCount" class="counter"> 0</span> total tasks</p>
+        
+                <button class="counter-container" id="deleteButton">Delete All</button>
+        </div>   
+        </div>      
+    </section>
+    <footer>
+        <div class="footer">
+            <p class="made-by">To-do App Made By</p> <br>
+            <p class="author">  <a href="https://github.com/yaxayra-garcia">Ayra Garcia</a></p>
+        </div>
+    </footer>    
+</body>
+</html>
